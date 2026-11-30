@@ -29,6 +29,7 @@ END = "<!-- LIVE:END -->"
 
 USER_AGENT = "Mozilla/5.0 (compatible; MaxiKirCas-readme-bot/1.0; +https://github.com/MaxiKirCas)"
 TIMEOUT_S = 20
+BLOCKED = {401, 403, 429}  # answers from a firewall, not from a broken site
 
 
 @dataclass
@@ -78,6 +79,9 @@ def count_links(html: str, pattern: str) -> int:
 def status_cell(probe: Probe) -> str:
     if probe.ok and probe.ms is not None:
         return f"🟢 {probe.status} · {probe.ms} ms"
+    if probe.status in BLOCKED:
+        # The site answered, but its firewall refused the bot: not an outage.
+        return f"🛡️ {probe.status} · bot shield"
     if probe.status:
         return f"🔴 {probe.status}"
     return "🔴 unreachable"
