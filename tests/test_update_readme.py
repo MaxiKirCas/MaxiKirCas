@@ -65,3 +65,8 @@ def test_count_uses_singular_only_for_one():
     assert count(1, "guide", "guides") == "**1** guide"
     assert count(4, "guide", "guides") == "**4** guides"
     assert count(None, "guide", "guides") == "**n/a** guides"
+
+
+def test_firewall_block_is_not_reported_as_outage():
+    assert status_cell(Probe(ok=False, status=403, ms=None, body="")) == "🛡️ 403 · bot shield"
+    assert status_cell(Probe(ok=False, status=503, ms=None, body="")) == "🔴 503"
