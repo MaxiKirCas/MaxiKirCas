@@ -1,0 +1,9 @@
+[project]
+name = "maxikircas-profile"
+version = "1.0.0"
+description = "Self-updating GitHub profile README"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

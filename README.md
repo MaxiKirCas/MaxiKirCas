@@ -1,40 +1,94 @@
 <h1 align="center">Maximilian Kirschberg Castillo</h1>
 
 <p align="center">
-  <b>Backend &amp; AI Engineer</b> · Python · Node.js / TypeScript · PostgreSQL · LLMs<br>
-  Málaga, Spain · open to my first in-house role, remote or in Málaga
+  <a href="https://team.kramaru.es/en/maxi/">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=640&lines=Backend+%26+AI+Engineer;PostgreSQL+%C2%B7+queues+%C2%B7+workers+%C2%B7+schedulers;LLM+pipelines+with+review+gates+and+tests;Systems+in+production%2C+not+toy+projects" alt="Backend & AI Engineer · PostgreSQL · queues · LLM pipelines">
+  </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maximilian-kirschberg-castillo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Maximilian%20Kirschberg-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://team.kramaru.es/en/maxi/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-team.kramaru.es-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="mailto:maxikirschberg1@icloud.com"><img alt="Email" src="https://img.shields.io/badge/Email-maxikirschberg1%40icloud.com-333333?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-remote%20%7C%20M%C3%A1laga-2EA043?style=for-the-badge">
 </p>
 
----
+```yaml
+whoami:
+  name: Maximilian Kirschberg Castillo
+  role: Backend & AI Engineer
+  based_in: Málaga, Spain (CET)
+  core: [Python, Node.js, TypeScript, PostgreSQL]
+  ai: [Claude API, Claude Code, llama.cpp, local LLMs, evaluation gates]
+  infra: [Linux, Docker, nginx, systemd, Cloudflare, GitHub Actions]
+  in_production: [multi-site publishing platform, app privacy registry, game-server catalogue, desktop POS]
+  method: Vibecoding — I design the architecture, build with AI agents, then review, test and deploy every change
+  learning: Python Developer track @ Escuela MUSK (Django, Flask, concurrency, data analysis)
+  looking_for: first in-house role as backend / AI developer, remote or in Málaga
+```
 
-## About me
+## 🔴 Live from my production systems
 
-I build backend systems and bring AI into products that run in production. I'm training as a Python Developer at Escuela MUSK and hold a Higher Diploma in Multiplatform App Development (grade 9.52/10).
+These numbers are not typed by hand. A scheduled GitHub Action runs [`scripts/update_readme.py`](scripts/update_readme.py) (tested with pytest) every 6 hours: it times each site, reads public numbers from them and rewrites this table. The badges below are checked again every time someone opens this page.
 
-I like the part nobody sees: queues, databases, deployments, and making sure no data gets lost along the way.
+<p>
+  <img alt="apptizo.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fapptizo.com&label=apptizo.com&up_message=online&down_message=offline&style=flat-square">
+  <img alt="nextgamenavigator.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fnextgamenavigator.com&label=nextgamenavigator.com&up_message=online&down_message=offline&style=flat-square">
+  <img alt="portfolio status" src="https://img.shields.io/website?url=https%3A%2F%2Fteam.kramaru.es&label=team.kramaru.es&up_message=online&down_message=offline&style=flat-square">
+  <img alt="TopSec customers" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fteam.kramaru.es%2Fapi%2Ftopsec-stats&query=%24.totalClientes&label=TopSec%20customers&color=8957E5&style=flat-square">
+</p>
 
-I work with the **Vibecoding** method: I design the architecture, build with AI agents, and review, test and deploy every change myself.
-
-## Featured work
-
-Most of my production code lives in private repositories, because these products are live and get copied. The showcase repos below explain what each system does, how it is built, the decisions behind it and the numbers it reached. Deeper technical walkthroughs are available on request.
-
-| Project | What it is | Highlights |
+<!-- LIVE:START -->
+| Product | Status | Live numbers |
 | --- | --- | --- |
-| [**Kramaru platform**](https://github.com/MaxiKirCas/kramaru-platform-showcase) | Multi-site publishing platform: TypeScript monorepo, workers and schedulers on PostgreSQL, LLM review steps | Up to 14 websites · 87 scheduled jobs · 200+ migrations |
-| [**apptizo**](https://github.com/MaxiKirCas/apptizo-showcase) | Android app privacy registry: opens the real APK and measures trackers and permissions | 71 bilingual listings · Google clicks ×36 (Jun–Oct 2026) · PageSpeed 100 |
-| [**NextGameNavigator**](https://github.com/MaxiKirCas/nextgamenavigator-showcase) | Catalogue, guides and store for Minecraft, FiveM and RedM servers | Editorial engine with a local LLM and 184 automated tests |
-| [**TopSec POS**](https://github.com/MaxiKirCas/topsec-pos-showcase) | Offline-first desktop POS in daily use at a real dry cleaner | Flutter + Node.js + MariaDB · live counters every 30 s |
-| [**TemporadasLifeSteal**](https://github.com/MaxiKirCas/TemporadasLifeSteal-releases) | Paper plugin for LifeSteal Minecraft servers (free edition) | 157 automated tests · one .jar for 6 game versions |
-| [**Escuela MUSK final project**](https://github.com/MaxiKirCas/PROYECTO-FINAL-MUSK) | Customer and sales analysis in Python | OOP + functional style · Pandas · pytest · GitHub Actions |
+| [apptizo.com](https://apptizo.com/) | 🟢 200 · 124 ms | **71** app listings · **4** research reports |
+| [nextgamenavigator.com](https://nextgamenavigator.com/en/) | 🟢 200 · 79 ms | **4** lab-tested guides · **1** catalogued resource |
+| TopSec POS (dry cleaner) | ⚪ shop closed / offline | **11,935** customers · **34** tickets printed · **32** WhatsApp notices |
+| [team.kramaru.es](https://team.kramaru.es/en/maxi/) | 🟢 200 · 140 ms | portfolio |
 
-## Tech stack
+<sub>Last refresh: <b>2026-11-30 13:49 UTC</b> · generated by <a href="scripts/update_readme.py"><code>scripts/update_readme.py</code></a> on a GitHub Actions schedule</sub>
+<!-- LIVE:END -->
+
+## 🧭 How my systems fit together
+
+```mermaid
+flowchart LR
+    U((Visitors)) --> CF[Cloudflare<br/>edge · WAF]
+    CF --> NX[nginx<br/>TLS · proxy · rate limits]
+    NX --> WEB[Next.js<br/>multi-tenant sites]
+    NX --> STATIC[Static sites<br/>rendered by Python]
+    NX --> API[Small Node.js APIs]
+    WEB --> PG[(PostgreSQL<br/>source of truth)]
+    SCH[Schedulers + systemd timers] --> Q[pg-boss queues] --> W[Workers]
+    W --> PG
+    W --> LLM[LLM steps<br/>draft · review · shadow judge]
+    W --> ALERT[Alert digests<br/>alert on absence]
+    POS[TopSec POS<br/>Flutter · local Node · MariaDB] -->|counters every 30 s| API
+    LOCAL[Local LLM<br/>llama.cpp] --> EDIT[Editorial engine<br/>184 tests] --> PG
+```
+
+## 🛠️ Featured work
+
+Most of my production code lives in private repositories, because these products are live and get copied. Each showcase repo explains the problem, the architecture, the decisions and the numbers. Deeper walkthroughs on request.
+
+| Project | Engineering inside | Stack |
+| --- | --- | --- |
+| [**Kramaru platform**](https://github.com/MaxiKirCas/kramaru-platform-showcase) | Multi-tenant TypeScript monorepo serving up to **14 sites** · **87 scheduled jobs** + **16 systemd timers** on pg-boss · **200+ migrations** · 20+ source adapters with a scoring layer · LLM review with a shadow judge | Node.js · TypeScript · Next.js · PostgreSQL · Redis · Docker |
+| [**apptizo**](https://github.com/MaxiKirCas/apptizo-showcase) | Pipeline that opens the real APK, extracts trackers and permissions and keeps the file hash as evidence · static render engine · release watcher · self-hosted analytics with bot filtering · **PageSpeed 100** | Python · PostgreSQL · Next.js · nginx · Cloudflare |
+| [**NextGameNavigator**](https://github.com/MaxiKirCas/nextgamenavigator-showcase) | Editorial engine where a local LLM drafts, Claude reviews and every fact needs a verified quote · **184 automated tests** · Search Console audit of published vs indexed pages | Next.js 16 · Python · llama.cpp · PostgreSQL |
+| [**TopSec POS**](https://github.com/MaxiKirCas/topsec-pos-showcase) | Offline-first desktop POS in daily use: local server so sales never depend on the internet · ESC/POS printing · WhatsApp notices · live counters pushed every 30 s | Flutter · Node.js · MariaDB |
+| [**TemporadasLifeSteal**](https://github.com/MaxiKirCas/TemporadasLifeSteal-releases) | Paper plugin with **157 automated tests**; one .jar runs on **6 game versions** (Java 21 and 25) | Java · Paper |
+| [**Escuela MUSK final project**](https://github.com/MaxiKirCas/PROYECTO-FINAL-MUSK) | Customer and sales analysis: OOP + functional style, 10 computed metrics, JSON report validated by CI | Python · Pandas · pytest · GitHub Actions |
+
+## ⚙️ Engineering notes from production
+
+- **Silent failures are the dangerous ones.** Two correct safety mechanisms (a weekly anti-spam cap and a 48 h cleanup) combined into silent data loss: 23 of 37 posts vanished with no error. Fix: auto-rescue before archiving, alerts when it fires, a watchdog on stuck backlogs and a cap-aware gate that stops spending LLM and render time.
+- **Analytics without third-party scripts.** nginx access logs → daily rollup tables in PostgreSQL → sessions rebuilt from page views with bot filtering → dashboard. No cookie banner, near-zero cost.
+- **Published is not indexed.** A daily job reconciles what the platform publishes with what Google actually indexes and flags orphan pages.
+- **LLMs behind gates.** Rule-based checks run before any model; a judge runs in shadow mode until it has been measured; drafts that cannot cite a source do not ship.
+- **Trust the artifact, not the deploy log.** A build once shipped stale code because `npm ci` failed quietly; since then I check which build is actually running before calling a deploy done.
+
+## 🧰 Tech stack
 
 **Languages & backend**
 
@@ -57,25 +111,27 @@ Most of my production code lives in private repositories, because these products
 ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-local%20LLMs-555555?style=flat-square)
 
-**Infrastructure**
+**Infrastructure & quality**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## How I work
+## 🐍 Contribution activity
 
-- Understand the real problem first, then draw the smallest architecture that solves it.
-- PostgreSQL as the source of truth until there is a real reason for something else.
-- Alert on absence, not only on errors: the worst failures are the silent ones.
-- Trust a deploy only after checking which build is actually running.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaxiKirCas/MaxiKirCas/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaxiKirCas/MaxiKirCas/output/github-snake.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/MaxiKirCas/MaxiKirCas/output/github-snake.svg">
+</picture>
 
-## Education
+## 🎓 Education
 
 - **Python Developer** — Escuela MUSK (2025 – 2026): performance and concurrency, data analysis, Git, Flask microservices, Django web apps
 - **Higher Diploma in Multiplatform App Development (DAM)** — Grupo ATU, Málaga (2022 – 2024), grade 9.52/10
 
-<p align="center"><i>Let's talk: <a href="mailto:maxikirschberg1@icloud.com">maxikirschberg1@icloud.com</a></i></p>
+<p align="center"><i>This profile updates itself. Let's talk: <a href="mailto:maxikirschberg1@icloud.com">maxikirschberg1@icloud.com</a></i></p>
