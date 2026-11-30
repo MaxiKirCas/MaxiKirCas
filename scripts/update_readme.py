@@ -42,7 +42,15 @@ class Probe:
 
 
 def fetch(url: str) -> Probe:
-    """GET a URL and time it. Never raises: failures come back as ok=False."""
+    """GET a URL, time it and log the outcome. Never raises."""
+    probe = _get(url)
+    detail = f"{probe.status} in {probe.ms} ms" if probe.ms is not None else f"failed ({probe.status or probe.body})"
+    print(f"GET {url} -> {detail}", file=sys.stderr)
+    return probe
+
+
+def _get(url: str) -> Probe:
+    """GET a URL and time it. Failures come back as ok=False."""
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     started = time.perf_counter()
     try:
@@ -52,8 +60,8 @@ def fetch(url: str) -> Probe:
             return Probe(ok=200 <= response.status < 400, status=response.status, ms=ms, body=body)
     except urllib.error.HTTPError as error:
         return Probe(ok=False, status=error.code, ms=None, body="")
-    except (urllib.error.URLError, TimeoutError, OSError):
-        return Probe(ok=False, status=None, ms=None, body="")
+    except (urllib.error.URLError, TimeoutError, OSError) as error:
+        return Probe(ok=False, status=None, ms=None, body=type(error).__name__)
 
 
 def count_urls(sitemap: str, pattern: str) -> int:
